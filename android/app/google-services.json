@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "806628610463",
+    "project_id": "nebula-app-10102",
+    "storage_bucket": "nebula-app-10102.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:806628610463:android:a103c2d9dd1aeec5f12daa",
+        "android_client_info": {
+          "package_name": "com.example.nebula_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL3pri1horNqaeGfaZ_UXM-uLd0ZeZV3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
